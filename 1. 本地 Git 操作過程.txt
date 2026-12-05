@@ -1,0 +1,49 @@
+1. 到下列網址下載 Git 軟體
+https://git-scm.com/ 
+
+
+git config --global user.email "Your E-Mail"
+git config --global user.name "Your Name"
+
+
+2. 在桌面建立一個資料夾，名稱自己取
+\TEST
+
+3. 在資料夾內建立一個文字檔，名稱是 Test.txt
+或是把老師給的範例檔案，拷貝進去這一個資料夾
+
+4. 在 \Git-TEST 目錄地底，按滑鼠右鍵，執行 windows PowerShell
+
+5. 依序執行以下 Git 指令
+
+git init
+
+git add .
+git commit -m "第一次修改確認"
+
+然後去異動 Test.txt 
+
+git add .
+git commit -m "第二次修改確認"
+
+git log
+git log --oneline
+
+然後去異動 Test.txt 
+
+git add .
+git commit -m "第三次修改確認"
+
+git log
+git log --oneline
+
+
+練習回復
+
+
+git restore --source=倉庫編號 -- .
+git restore --source=9b517ec -- .
+
+觀察檔案是否被復原了
+
+
